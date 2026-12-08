@@ -13,7 +13,7 @@ echo "android:  $(sh_ getprop ro.build.version.release) (API $(sh_ getprop ro.bu
 echo "low_ram:  $(sh_ getprop ro.config.low_ram)"
 
 echo; echo "== Memory"
-sh_ grep -E 'MemTotal|MemAvailable|SwapTotal|SwapFree' /proc/meminfo
+sh_ "grep -E 'MemTotal|MemAvailable|SwapTotal|SwapFree' /proc/meminfo"
 
 echo; echo "== Storage (/data)"
 sh_ df -h /data | tail -1
